@@ -1,0 +1,14 @@
+<!--
+  IMPORTANT: this block must NOT be left inside the ossec.conf
+  template's default commented-out example (between <!-- and -->).
+  That was the root cause of a multi-hour "silent failure" in this
+  lab — the config appeared correct via grep/manual review, but the
+  manager's XML parser never loaded it at all.
+-->
+<active-response>
+  <disabled>no</disabled>
+  <command>firewall-drop</command>
+  <location>local</location>
+  <rules_id>5763</rules_id>
+  <timeout>600</timeout>
+</active-response>

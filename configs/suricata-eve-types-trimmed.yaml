@@ -1,0 +1,17 @@
+# Only 'alert' events are logged to eve.json.
+# All other event types (http, dns, tls, flow, stats, etc.) are disabled
+# to prevent overwhelming the SIEM's JSON decoder with verbose,
+# deeply-nested records that aren't needed for alerting.
+types:
+  - alert:
+      tagged-packets: yes
+#  - frame:
+#      enabled: no
+#  - anomaly:
+#      enabled: yes
+#  - http:
+#  - dns:
+#  - tls:
+#  - files:
+#  - flow
+#  ... (all other types disabled)
