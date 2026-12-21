@@ -1,0 +1,5 @@
+*.log
+*passwords*
+*credentials*
+*.env
+wazuh-install-files.tar
